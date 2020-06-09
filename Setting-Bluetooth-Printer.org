@@ -1,0 +1,8 @@
+untuk  setting dengan terminal brat
+#+BEGIN_SRC bash
+SET_BTNAME==NeiraTS
+SET_BTPINS==1234
+SET_IPADDR==13.228.240.228
+SET_IPPORT==6969
+SET_QRPORT==7669
+#+END_SRC
